@@ -31,3 +31,5 @@ As part of this project, we help everyone to generate question papers with ease.
 
 ##### [Future Enhancements](https://github.com/Team-Tomato/QP-Generator/wiki/_new#future-enhancements)
 A JSON file should be generated at submission so that users can upload it and get their existing paper or use it for ad hoc typing.
+
+**_Note:_** We no were use cookies or caches or any form storage to store the questions.
