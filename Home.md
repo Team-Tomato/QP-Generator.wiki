@@ -1,6 +1,6 @@
 # [Welcome to the QP-Generator wiki!](https://github.com/Team-Tomato/QP-Generator/wiki/_new#welcome-to-the-qp-generator-wiki)
 
-## [QP Generator for CEG](https://github.com/Team-Tomato/QP-Generator/wiki/_new#qp-generator)
+## [QP Generator for colleges](https://github.com/Team-Tomato/QP-Generator/wiki/_new#qp-generator)
 
 ### [System Architecture](https://github.com/Team-Tomato/QP-Generator/wiki/_new#system-architecture)
 ![Sys Arch](https://github.com/Team-Tomato/QP-Generator/blob/master/Asset/Images/webQP.jpg)
